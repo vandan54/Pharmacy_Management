@@ -1,0 +1,4 @@
+RewriteEngine On
+
+# Redirect base URL to login.php
+RewriteRule ^$ /Pharmacy-Management/login.php [R=301,L]
